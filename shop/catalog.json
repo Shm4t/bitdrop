@@ -1,0 +1,220 @@
+[
+  {
+    "id": "steam",
+    "art": "steam",
+    "title": "Пополнение Steam",
+    "cat": "Игры",
+    "kind": "steam",
+    "info": "Выбери сумму пополнения в рублях. Используй вымышленный логин для проверки.",
+    "active": true,
+    "plans": [
+      {
+        "name": "100 ₽",
+        "price": 109,
+        "cost": 100
+      },
+      {
+        "name": "500 ₽",
+        "price": 545,
+        "cost": 500
+      },
+      {
+        "name": "1 000 ₽",
+        "price": 1090,
+        "cost": 1000
+      },
+      {
+        "name": "2 000 ₽",
+        "price": 2180,
+        "cost": 2000
+      }
+    ]
+  },
+  {
+    "id": "stars",
+    "art": "stars",
+    "title": "Telegram Stars",
+    "cat": "Telegram",
+    "kind": "telegram",
+    "info": "Звёзды для себя или в подарок. Укажи тестовое имя получателя.",
+    "active": true,
+    "plans": [
+      {
+        "name": "50 звёзд",
+        "price": 89,
+        "cost": 75
+      },
+      {
+        "name": "100 звёзд",
+        "price": 169,
+        "cost": 150
+      },
+      {
+        "name": "250 звёзд",
+        "price": 415,
+        "cost": 375
+      },
+      {
+        "name": "500 звёзд",
+        "price": 819,
+        "cost": 750
+      }
+    ]
+  },
+  {
+    "id": "premium",
+    "art": "premium",
+    "title": "Telegram Premium",
+    "cat": "Telegram",
+    "kind": "telegram",
+    "info": "Выбери срок подписки и укажи тестовое имя получателя.",
+    "active": true,
+    "plans": [
+      {
+        "name": "3 месяца",
+        "price": 1190,
+        "cost": 1040
+      },
+      {
+        "name": "6 месяцев",
+        "price": 1690,
+        "cost": 1490
+      },
+      {
+        "name": "12 месяцев",
+        "price": 2990,
+        "cost": 2590
+      }
+    ]
+  },
+  {
+    "id": "esim",
+    "art": "esim",
+    "title": "eSIM для поездок",
+    "cat": "eSIM",
+    "kind": "code",
+    "info": "Мобильный интернет в поездке. Все пакеты рассчитаны на 30 дней. В демо выдаётся образец кода без подключения к сети.",
+    "active": true,
+    "plans": [
+      {
+        "name": "Турция · 5 ГБ",
+        "price": 499,
+        "cost": 420
+      },
+      {
+        "name": "Таиланд · 5 ГБ",
+        "price": 599,
+        "cost": 490
+      },
+      {
+        "name": "ОАЭ · 5 ГБ",
+        "price": 1399,
+        "cost": 1170
+      },
+      {
+        "name": "ОАЭ · 10 ГБ",
+        "price": 2399,
+        "cost": 2000
+      }
+    ]
+  },
+  {
+    "id": "ps",
+    "art": "ps",
+    "title": "PlayStation Store",
+    "cat": "Подарочные карты",
+    "kind": "code",
+    "info": "Подарочная карта для аккаунта США. В демо выдаётся неактивный пример кода.",
+    "active": true,
+    "plans": [
+      {
+        "name": "10 USD",
+        "price": 1090,
+        "cost": 960
+      },
+      {
+        "name": "25 USD",
+        "price": 2690,
+        "cost": 2390
+      },
+      {
+        "name": "50 USD",
+        "price": 5290,
+        "cost": 4790
+      }
+    ]
+  },
+  {
+    "id": "xbox",
+    "art": "xbox",
+    "title": "Xbox Game Pass",
+    "cat": "Подписки",
+    "kind": "code",
+    "info": "Подписка для аккаунта США. В демо выдаётся неактивный пример кода.",
+    "active": true,
+    "plans": [
+      {
+        "name": "1 месяц",
+        "price": 1390,
+        "cost": 1190
+      },
+      {
+        "name": "3 месяца",
+        "price": 3890,
+        "cost": 3350
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "art": "apple",
+    "title": "Apple Gift Card",
+    "cat": "Подарочные карты",
+    "kind": "code",
+    "info": "Номиналы в долларах для региона США. В демо выдаётся неактивный пример кода.",
+    "active": true,
+    "plans": [
+      {
+        "name": "5 USD",
+        "price": 550,
+        "cost": 480
+      },
+      {
+        "name": "10 USD",
+        "price": 1090,
+        "cost": 960
+      },
+      {
+        "name": "25 USD",
+        "price": 2680,
+        "cost": 2390
+      }
+    ]
+  },
+  {
+    "id": "play",
+    "art": "play",
+    "title": "Google Play",
+    "cat": "Подарочные карты",
+    "kind": "code",
+    "info": "Подарочная карта для региона США. В демо выдаётся неактивный пример кода.",
+    "active": true,
+    "plans": [
+      {
+        "name": "5 USD",
+        "price": 540,
+        "cost": 480
+      },
+      {
+        "name": "10 USD",
+        "price": 1080,
+        "cost": 960
+      },
+      {
+        "name": "25 USD",
+        "price": 2680,
+        "cost": 2390
+      }
+    ]
+  }
+]
